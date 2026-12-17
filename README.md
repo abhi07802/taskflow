@@ -1,5 +1,6 @@
 # TaskFlow
 
+**Live demo:** https://taskflow-omega-seven-79.vercel.app
 A full-stack, drag-and-drop task board built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS**.
 
 ## Features
@@ -16,7 +17,7 @@ A full-stack, drag-and-drop task board built with **Next.js 15 (App Router)**, *
 ## Tech Stack
 - **Framework:** Next.js 15 (App Router, Server + Client Components)
 - **Language:** TypeScript
-- **Styling:** Tailwind CSS v4 (class-based dark mode)
+- **Styling:** TaiGlwind CSS v4 (class-based dark mode)
 - **Drag & drop:** @dnd-kit/core, @dnd-kit/sortable
 - **Animation:** framer-motion
 - **Notifications:** react-hot-toast
